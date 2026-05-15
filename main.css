@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+    justify-content: center;
+    width: 1000px;
+    height: 50px;
+    background: rgb(252, 227, 115);
+    border-radius: 10px;
+}
+
+.header .navbar {
+   
+}
+
+.ul-item {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    align-items: center;
+}
+
+.ul-item h4 {
+    font-size: 22px;
+}
+
+.header_section {
+    font-size: 20px;
+    color: rgb(42, 71, 189);
+}
+
+.bx-sun {
+    background: #dec1c1;
+    border: none;
+    cursor: pointer;
+    font-size: 25px;
+    border-radius: 50%;
+    padding: 5px;
+}
+
+.ul-item h5 {
+    padding: 5px 10px;
+    background: rgba(234, 177, 4, 0.938);
+    border-radius: 20px;
+    color: white;
+    font-size: 20px;
+}
+
+.section {
+    margin: 100px;
+    width: 400px;
+}
+
+.section-icons {
+    font-size: 28px;
+}
+
+.bxl-instagram-alt {
+    background: linear-gradient(45deg, #daf033 0%, #e20d1f 25%, #fe0505 50%, #cc2366 75%, #bc1888 100%);                
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    display: inline-block;
+    font-size: 35px;
+}
+
+.bxl-tiktok, .bx-headphone {
+    background-color: #000;
+    color: wheat;
+    border-radius: 10px;
+} 
+
+.bx-play-circle {
+    background: #fe0505;
+    border-radius: 10px;
+    color: wheat;
+}
